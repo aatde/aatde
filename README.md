@@ -1,17 +1,16 @@
-# Hi there, I'm Abdullah! 👋
+# Hi, I'm Abdullah 👋
 
-I'm an engineer transitioning into building **AI Solutions**. Currently, I'm learning how to code, integrate AI APIs, and build real-world projects.
+I'm an engineer with a background in electrical power infrastructure, now learning to build practical AI solutions.
 
-## 🚀 What I'm up to
-- 🐍 Learning Python and core programming concepts.
-- 🤖 Exploring how to build AI Solutions (RAG, Automation, and Agents).
-- 🛠️ Building projects and sharing my journey publicly (**Build in Public**).
-- 🎯 My goal: To deeply understand *why* things work, not just make them run.
+I learn in public: I write small programs, document what I learn, and publish it all here.
 
-## 🧰 Tech Stack & Tools I'm Learning
-- **Languages:** Python
-- **AI & Tools:** AI APIs, Prompt Engineering
-- **Version Control:** Git & GitHub
+## What I'm working on
+- Learning Python fundamentals, one small exercise at a time
+- Next: working with APIs, then RAG and automation
+- Goal: understand *why* things work, not just make them run
 
----
-*"Understanding the 'Why' is more important than just copying the code."*
+## My journey so far
+📂 [My-Python-Journey](https://github.com/aatde/My-Python-Journey): Python exercises with notes on what I learned and what went wrong
+
+## Currently learning
+Python · Git & GitHub · How LLMs work
