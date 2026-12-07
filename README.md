@@ -1,16 +1,12 @@
 # Hi, I'm Abdullah 👋
 
-I'm an engineer with a background in electrical power infrastructure, now learning to build practical AI solutions.
+I'm an electrical engineer with a background in power infrastructure. I'm learning Python in public and working toward building practical AI solutions.
 
-I learn in public: I write small programs, document what I learn, and publish it all here.
+Start here: [My Python Journey](https://github.com/aatde/My-Python-Journey), a record of my exercises, mistakes, and how I fixed them.
 
-## What I'm working on
-- Learning Python fundamentals, one small exercise at a time
-- Next: working with APIs, then RAG and automation
-- Goal: understand *why* things work, not just make them run
+## What I'm learning
 
-## My journey so far
-📂 [My-Python-Journey](https://github.com/aatde/My-Python-Journey): Python exercises with notes on what I learned and what went wrong
+- **Now:** Python fundamentals and Git, one exercise at a time.
+- **Next:** APIs, then retrieval-augmented generation (RAG) and automation.
 
-## Currently learning
-Python · Git & GitHub · How LLMs work
+My goal is to understand why things work, not just make them run.
